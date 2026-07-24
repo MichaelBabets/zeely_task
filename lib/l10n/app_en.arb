@@ -1,0 +1,53 @@
+{
+  "@@locale": "en",
+  "appTitle": "Zeely Task",
+
+  "allAvatarsTitle": "All avatars",
+
+  "filterGenderLabel": "Gender",
+  "filterAgeLabel": "Age",
+  "filterPoseLabel": "Pose",
+
+  "genderMen": "Men",
+  "genderWomen": "Women",
+  "genderMale": "Male",
+  "genderFemale": "Female",
+
+  "ageGroupYoungAdultsTitle": "Young adults",
+  "ageGroupYoungAdultsRange": "18–24",
+  "ageGroupAdultsTitle": "Adults",
+  "ageGroupAdultsRange": "25–39",
+  "ageGroupMiddleAgedAdultsTitle": "Middle-aged adults",
+  "ageGroupMiddleAgedAdultsRange": "40–64",
+  "ageGroupOlderAdultsTitle": "Older adults",
+  "ageGroupOlderAdultsRange": "65+",
+
+  "poseStanding": "Standing",
+  "poseSitting": "Sitting",
+  "poseSelfie": "Selfie",
+  "poseCarSelfie": "Car selfie",
+  "poseWalking": "Walking",
+
+  "saveButton": "Save",
+  "clearFiltersButton": "Clear filters",
+  "resetFiltersTooltip": "Reset filters",
+
+  "avatarCardSubtitle": "{gender} · {age}",
+  "@avatarCardSubtitle": {
+    "placeholders": {
+      "gender": {
+        "type": "String"
+      },
+      "age": {
+        "type": "int"
+      }
+    }
+  },
+
+  "emptyStateTitle": "Nothing was found using these filters",
+
+  "errorStateTitle": "Something went wrong",
+  "retryButton": "Retry",
+
+  "backButtonTooltip": "Back"
+}
